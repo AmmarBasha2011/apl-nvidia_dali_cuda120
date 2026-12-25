@@ -1,0 +1,20 @@
+{
+  "name": "nvidia_dali_cuda120",
+  "package": "nvidia-dali-cuda120",
+  "version": "1.0.0",
+  "title": "مكتبة nvidia_dali_cuda120 للغة APL",
+  "description": "مكتبة nvidia_dali_cuda120 للغة APL. كلمات عربية للغة APL تلف حزمة nvidia.",
+  "entry": "nvidia_dali_cuda120_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "nvidia-dali-cuda120"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "nvidia_dali_cuda120"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-nvidia_dali_cuda120"
+}
