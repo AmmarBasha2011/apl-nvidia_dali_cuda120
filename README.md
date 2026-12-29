@@ -1,3 +1,5 @@
+Last updated: 2026-12-25
+
 # مكتبة nvidia_dali_cuda120 للغة APL
 
 مكتبة nvidia_dali_cuda120 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `nvidia`.
